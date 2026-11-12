@@ -6,6 +6,8 @@
 
 Cubi 2 is a self-balancing cube for the classroom. Three reaction wheels, one on each of three faces, and the battery sit inside a printed box; the box rides in a cage of 12 beams, with a rolling sphere around it. It is designed so that high-school students can build it and work with it to learn physics, mathematics, programming and space on a real machine.
 
+https://github.com/user-attachments/assets/db25b1dd-3279-4ec5-bf4b-6f89819903a3
+
 Cubi 2 is designed in parametric code: one model makes the mechanical build, the three electronics boards, every cable and the printed documents. The numbers - dimensions, clearances, screws, inserts, print settings, weights - come from tests and from real builds and prints, not from theory alone.
 
 This repository holds the **CAD files** (STEP and STL), the **build guides** (PDF) and the **Cubi 2 app** (code). The parametric model itself is not part of this repository.
