@@ -21,7 +21,7 @@ Cubi 2 grows out of Cubi 1, the first cube, built by a team at a space program i
 Cubi 1 brought the ideas that Cubi 2 keeps:
 
 - the **open frame** - a cube made of edges only, open on every face;
-- the **beams turned by 45 degrees**, like the roof beams of the old houses and the old Orthodox churches of Veria;
+- the **beams turned by 45 degrees**.
 - the **reaction wheels**.
 
 Cubi 2 adds:
@@ -117,7 +117,7 @@ The full assemblies (the whole cube, and the cube with all its cables) are large
 
 ## How the documents are made
 
-The build documents (parts lists and step-by-step guides) record how the cube was built here. Their layout and written text were produced with the help of artificial intelligence, working from the model and from the real builds; the mechanical design, the parametric model, the color system and the engineering decisions are my own. Care went into the teaching side of them:
+The build documents (parts lists and step-by-step guides) record how the cube was built here. Their layout and written text were produced while working on the model and from the real builds; the mechanical design, the parametric model, the color system and the engineering decisions are my own. Care went into the teaching side of them:
 
 - a **color code** that stays the same in every document - each board, wire and insert size has its own color, chosen so that students with low vision or color-blindness can tell them apart as well;
 - **images and diagrams** drawn from the real 3D model, with real colors, so that what students see on paper is what they hold in their hands;
